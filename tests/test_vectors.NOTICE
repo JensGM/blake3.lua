@@ -1,0 +1,7 @@
+test_vectors.json is the file test_vectors/test_vectors.json of the BLAKE3 repository,
+https://github.com/BLAKE3-team/BLAKE3, at commit 3d2992d47ca48a023da9f20dd458d1dadc3ab895,
+without a change.
+
+The BLAKE3 repository is released into the public domain with CC0 1.0 (and is also
+available under Apache 2.0 or Apache 2.0 with LLVM exceptions). This file is used here under
+the CC0 1.0 terms, as the rest of this repository (LICENSE).
